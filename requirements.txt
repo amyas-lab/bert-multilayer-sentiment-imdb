@@ -1,0 +1,11 @@
+# Same versions as the notebook's installation cell (Linux + NVIDIA GPU)
+tensorflow[and-cuda]==2.20.0
+tensorflow-text==2.20.1
+tf-keras==2.20.1
+tensorflow-hub==0.16.1
+setuptools==80.9.0
+datasets==4.3.0
+scikit-learn>=1.6,<2
+matplotlib>=3.9,<4
+numpy
+notebook
