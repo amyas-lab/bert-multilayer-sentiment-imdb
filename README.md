@@ -196,8 +196,7 @@ increase overfitting.
 **What was difficult in training?**
 The older TF Hub model needs legacy Keras, so package versions are pinned. Length 512 is expensive in memory and time,
 so token IDs are computed once and cached. Overfitting is limited with dropout, weight decay, early stopping and
-checkpoints. Section 2.3 of the notebook was written *before* the full run; the measured behaviour is in
-[Results](#5-results).
+checkpoints. It still appeared mildly in trial 2, as shown in [Results](#5-results).
 
 **Is BERT a good fit for sentiment analysis?**
 Yes. It models how nearby and distant words change an opinion, and pretraining reduces the labelled data needed. Its
